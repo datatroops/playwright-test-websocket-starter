@@ -1,0 +1,36 @@
+{
+    "name": "playwright-websocket-automation",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "npx playwright test",
+        "lint": "eslint 'src/**/*.{ts,js}'",
+        "lint:fix": "eslint 'src/**/*.{ts,js}' --fix",
+        "format": "prettier --check .",
+        "format:fix": "prettier --write ."
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "devDependencies": {
+        "@playwright/test": "^1.57.0",
+        "@types/node": "^25.0.3",
+        "@types/ws": "^8.18.1",
+        "@typescript-eslint/eslint-plugin": "^8.52.0",
+        "@typescript-eslint/parser": "^8.52.0",
+        "eslint": "^9.39.2",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-plugin-prettier": "^5.5.4",
+        "playwright": "^1.57.0",
+        "prettier": "^3.7.4",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.9.3",
+        "typescript-eslint": "^8.52.0",
+        "ws": "^8.19.0"
+    },
+    "dependencies": {
+        "dotenv": "^17.2.3",
+        "zod": "^4.3.5"
+    }
+}
